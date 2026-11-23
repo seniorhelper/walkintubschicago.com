@@ -655,11 +655,11 @@
             <!-- Honeypot: real users never see or fill these -->
             <div class="hp-field" aria-hidden="true">
               <label for="hp_website">Website</label>
-              <input type="text" id="hp_website" name="website" tabindex="-1" autocomplete="off" />
+              <input type="text" id="hp_website" name="_honey" tabindex="-1" autocomplete="off" />
             </div>
             <div class="hp-field" aria-hidden="true">
               <label for="hp_company">Company</label>
-              <input type="text" id="hp_company" name="company" tabindex="-1" autocomplete="off" />
+              <input type="text" id="hp_company" name="_honey2" tabindex="-1" autocomplete="off" />
             </div>
             <label class="fLabel" for="user_name">Your Name <span class="req">*</span></label>
             <input class="fInput" type="text" id="user_name" name="user_name" placeholder="Jane Smith" required />
@@ -695,7 +695,7 @@
   </div>
 </section>
 
-<section class="bbb-why" aria-labelledby="bbb-why-h"><div class="wrap bbb-why-in"><div class="bbb-why-main"><p class="bbb-why-k">Straight answers</p><h2 id="bbb-why-h">Why families choose Aging Safely Baths</h2><p class="bbb-why-intro">Winters are long and bathrooms in older Chicago homes can be tight. Families tend to pick us for practical reasons:</p><div class="bbb-why-grid"><div class="bbb-why-i"><h3>We are BBB accredited</h3><p>Use the seal to see our profile with the Better Business Bureau.</p></div><div class="bbb-why-i"><h3>Focused on this since 2012</h3><p>Accessible bathing has been our whole focus for well over a decade.</p></div><div class="bbb-why-i"><h3>Brands side by side</h3><p>Compare Meditub, RANE and Bestbath, Hydro Dimensions, and Ella&#39;s Bubbles (we are an authorized Ella&#39;s seller).</p></div><div class="bbb-why-i"><h3>Quick installs</h3><p>Many projects wrap up in a single day, so daily routines get back to normal fast.</p></div></div></div><div class="bbb-why-side"><a class="bbb-seal bbb-v" href="https://www.bbb.org/us/co/denver/profile/walk-in-tubs/aging-safely-walk-in-tubs-1296-90145069/#sealclick" target="_blank" rel="nofollow noopener" aria-label="BBB Accredited Business, Aging Safely Walk in Tubs"><img src="https://seal-alaskaoregonwesternwashington.bbb.org/seals/blue-seal-200-65-bbb-90145069.png" width="200" height="65" alt="Aging Safely Walk in Tubs BBB Business Review" loading="lazy" decoding="async"></a><p>Have a question first? <a href="tel:18887792284">1-888-779-2284</a>. Honest guidance, never a push.</p></div></div></section>
+<section class="bbb-why" aria-labelledby="bbb-why-h"><div class="wrap bbb-why-in"><div class="bbb-why-main"><p class="bbb-why-k">Straight answers</p><h2 id="bbb-why-h">Why families choose Aging Safely Baths</h2><p class="bbb-why-intro">Winters are long and bathrooms in older Chicago homes can be tight. Families tend to pick us for practical reasons:</p><div class="bbb-why-grid"><div class="bbb-why-i"><h3>We are BBB accredited</h3><p>Use the seal to see our profile with the Better Business Bureau.</p></div><div class="bbb-why-i"><h3>Focused on this since 2011</h3><p>Accessible bathing has been our whole focus for well over a decade.</p></div><div class="bbb-why-i"><h3>Brands side by side</h3><p>Compare Meditub, RANE and Bestbath, Hydro Dimensions, and Ella&#39;s Bubbles (we are an authorized Ella&#39;s seller).</p></div><div class="bbb-why-i"><h3>Quick installs</h3><p>Many projects wrap up in a single day, so daily routines get back to normal fast.</p></div></div></div><div class="bbb-why-side"><a class="bbb-seal bbb-v" href="https://www.bbb.org/us/co/denver/profile/walk-in-tubs/aging-safely-walk-in-tubs-1296-90145069/#sealclick" target="_blank" rel="nofollow noopener" aria-label="BBB Accredited Business, Aging Safely Walk in Tubs"><img src="https://seal-alaskaoregonwesternwashington.bbb.org/seals/blue-seal-200-65-bbb-90145069.png" width="200" height="65" alt="Aging Safely Walk in Tubs BBB Business Review" loading="lazy" decoding="async"></a><p>Have a question first? <a href="tel:18887792284">1-888-779-2284</a>. Honest guidance, never a push.</p></div></div></section>
 
 <!-- WHY US -->
 <section class="whySection">
@@ -1160,87 +1160,9 @@
 
 <div class="mDock"><a class="mCall" href="tel:18887792284"><svg class="svgi" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M6.6 10.8a15.1 15.1 0 0 0 6.6 6.6l2.2-2.2a1 1 0 0 1 1-.25 11.4 11.4 0 0 0 3.6.57 1 1 0 0 1 1 1V20a1 1 0 0 1-1 1A17 17 0 0 1 3 4a1 1 0 0 1 1-1h3.5a1 1 0 0 1 1 1c0 1.25.2 2.45.57 3.57a1 1 0 0 1-.25 1z"/></svg>Call now</a><a class="mQuote" href="#quote"><svg class="svgi" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8zm0 2.5L17.5 8H14zM8 13h8v2H8zm0 4h8v2H8zM8 9h4v2H8z"/></svg>Free quote</a></div>
 
-<!-- EmailJS -->
-<script src="https://cdn.jsdelivr.net/npm/@emailjs/browser@4.4.1/dist/email.min.js"></script>
+<script src="/assets/quote.js" defer></script>
 <script>
 (function(){
-  emailjs.init({publicKey:'alWutsHLG6c3h9P2j'});
-
-  // Stamp when the form loaded (bots submit instantly)
-  var loadedAt = Date.now();
-  var loadField = document.getElementById('form_loaded_at');
-  if(loadField) loadField.value = loadedAt;
-
-  // Form submit
-  var form = document.getElementById('quoteForm');
-  var status = document.getElementById('formStatus');
-  form.addEventListener('submit', function(e){
-    e.preventDefault();
-
-    // --- HONEYPOT CHECK ---
-    var hpWebsite = (form.elements['website'] || {}).value || '';
-    var hpCompany = (form.elements['company'] || {}).value || '';
-    if(hpWebsite || hpCompany){
-      // Silently fake success — don't tip off the bot
-      status.textContent = 'Message sent! We\u2019ll be in touch shortly.';
-      status.className = 'success';
-      form.reset();
-      return;
-    }
-
-    // --- TIME-BASED CHECK (must take >3 seconds to fill out) ---
-    var elapsed = Date.now() - loadedAt;
-    if(elapsed < 3000){
-      status.textContent = 'Message sent! We\u2019ll be in touch shortly.';
-      status.className = 'success';
-      form.reset();
-      return;
-    }
-
-    // --- BASIC FIELD VALIDATION ---
-    var name  = (form.elements['user_name']  || {}).value || '';
-    var phone = (form.elements['user_phone'] || {}).value || '';
-    var zip   = (form.elements['user_zip']   || {}).value || '';
-    if(!name.trim() || !phone.trim() || !zip.trim()){
-      status.textContent = 'Please fill in your name, phone number, and ZIP code.';
-      status.className = 'error';
-      return;
-    }
-    // Reject obviously fake phone numbers (all same digit, too short)
-    var digitsOnly = phone.replace(/\D/g,'');
-    if(digitsOnly.length < 10 || /^(\d)\1{9,}$/.test(digitsOnly)){
-      status.textContent = 'Please enter a valid phone number.';
-      status.className = 'error';
-      return;
-    }
-    // Reject obviously fake ZIP codes
-    if(!/^\d{5}(-\d{4})?$/.test(zip.trim())){
-      status.textContent = 'Please enter a valid 5-digit ZIP code.';
-      status.className = 'error';
-      return;
-    }
-
-    var btn = form.querySelector('.btnSubmit');
-    btn.disabled = true;
-    btn.textContent = 'Sending\u2026';
-    status.textContent = '';
-    status.className = '';
-    emailjs.sendForm('service_usimtub','template_5n0cskt',form)
-      .then(function(){
-        status.textContent = 'Message sent! We\u2019ll be in touch shortly.';
-        status.className = 'success';
-        form.reset();
-        loadedAt = Date.now(); // reset timer after successful send
-        btn.disabled = false;
-        btn.textContent = 'Send My Free Quote Request';
-      }, function(){
-        status.textContent = 'Something went wrong. Please call us at 1-888-779-2284.';
-        status.className = 'error';
-        btn.disabled = false;
-        btn.textContent = 'Send My Free Quote Request';
-      });
-  });
-
   // FAQ accordion
   document.querySelectorAll('.faqQ').forEach(function(btn){
     btn.addEventListener('click', function(){
