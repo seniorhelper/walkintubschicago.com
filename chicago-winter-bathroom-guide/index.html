@@ -80,7 +80,7 @@
     "@id": "https://walkintubschicago.com/#org"
    },
    "datePublished": "2026-10-10",
-   "dateModified": "2026-10-10",
+   "dateModified": "2026-11-30",
    "image": [
     "https://walkintubschicago.com/og-walkintubschicago.png"
    ],
@@ -413,6 +413,20 @@ caption{text-align:left;padding:12px 14px;font-weight:800;color:var(--navy)}
   </div>
   <div class="box" style="align-self:center"><p><strong>Simple check:</strong> photograph the label on your water heater. Tank size, fuel and age tell us most of what we need to know.</p></div>
 </div></section>
+<section class="sec alt" id="hot-water-check"><div class="wrap" style="max-width:880px">
+  <h2>Will my water heater fill a walk-in tub in January?</h2>
+  <p>This quick check uses simple mixing math. A bath around 102&deg;F is made by blending hot water from the tank with cold water from the street. The colder the incoming water, the more of the fill has to come from the tank. Pick the coldest option for a Chicago winter. Nothing you enter is sent anywhere.</p>
+  <form id="hw-form" class="box" novalidate>
+    <p><label for="hw-fill"><strong>Tub fill in gallons</strong> (from the model spec sheet)</label><br><input id="hw-fill" name="hw-fill" type="number" inputmode="decimal" min="10" max="150" step="1" value="50" style="min-height:44px;font:inherit;padding:6px 10px;width:10em;max-width:100%"></p>
+    <p><label for="hw-tank"><strong>Water heater tank size</strong></label><br><select id="hw-tank" name="hw-tank" style="min-height:44px;font:inherit;max-width:100%"><option value="30">30 gallons</option><option value="40" selected>40 gallons</option><option value="50">50 gallons</option><option value="75">75 gallons</option></select></p>
+    <p><label for="hw-in"><strong>Incoming cold water</strong></label><br><select id="hw-in" name="hw-in" style="min-height:44px;font:inherit;max-width:100%"><option value="40" selected>Very cold, about 40&deg;F (deep winter)</option><option value="55">Cool, about 55&deg;F (spring or fall)</option><option value="70">Mild, about 70&deg;F (late summer)</option></select></p>
+    <p><label for="hw-set"><strong>Water heater setting</strong></label><br><select id="hw-set" name="hw-set" style="min-height:44px;font:inherit;max-width:100%"><option value="120" selected>About 120&deg;F (common setting)</option><option value="130">About 130&deg;F</option><option value="140">About 140&deg;F (needs an anti-scald mixing valve)</option></select></p>
+    <p><button class="btn btnPrimary" type="submit">Check my hot water</button></p>
+    <div id="hw-out" role="status" aria-live="polite" tabindex="-1"></div>
+    <noscript><p>The check needs JavaScript. The rule of thumb: the colder the incoming water, the larger share of the fill must come from the tank, so a tank that fills the tub in August can run short in February.</p></noscript>
+  </form>
+  <p class="note">The tank figure assumes you get roughly 70 percent of a tank as hot water before it cools, a rough planning assumption. Real results depend on the heater's age, recovery rate and first-hour rating. Never set a heater above 120&deg;F without an anti-scald valve at the tub. Last reviewed: November 2026.</p>
+</div></section>
 
 <section class="sec" id="warm"><div class="wrap">
   <h2>Staying warm in the tub</h2>
@@ -502,11 +516,14 @@ caption{text-align:left;padding:12px 14px;font-weight:800;color:var(--navy)}
     <li><a href="tel:18887792284">1-888-779-2284 (BATH)</a></li>
     <li><a href="/contact/">Request a free quote</a></li>
     <li><a href="/chicago-neighborhoods/">Areas we serve</a></li>
-    <li><a href="/">Walk In Tubs Chicago home</a></li><li><a href="/privacy/">Privacy</a></li></ul></div>
+    <li><a href="/">Walk In Tubs Chicago home</a></li><li><a href="/privacy/">Privacy</a></li><li><a href="/accessibility/">Accessibility</a></li></ul></div>
   <p class="fine">&copy; 2026 Aging Safely Baths, Walk In Tubs Chicago. Brand names are trademarks of their owners. Information on this site is general and is not medical, legal or tax advice.</p>
 </div><p class="liability-note" style="max-width:1100px;margin:14px auto 0;padding:0 16px;font-size:13px;line-height:1.55;opacity:.85">Not medical advice. Talk with your doctor or an occupational therapist about your needs. No bathing product removes all risk.</p></footer>
 <div class="dock"><a class="dCall" href="tel:18887792284"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M6.6 10.8a15.1 15.1 0 0 0 6.6 6.6l2.2-2.2a1 1 0 0 1 1-.25 11.4 11.4 0 0 0 3.6.57 1 1 0 0 1 1 1V20a1 1 0 0 1-1 1A17 17 0 0 1 3 4a1 1 0 0 1 1-1h3.5a1 1 0 0 1 1 1c0 1.25.2 2.45.57 3.57a1 1 0 0 1-.25 1z"/></svg>Call now</a><a class="dQuote" href="#quote"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8zm0 2.5L17.5 8H14zM8 13h8v2H8zm0 4h8v2H8zM8 9h4v2H8z"/></svg>Free quote</a></div>
 <script src="/assets/quote.js" defer></script>
+<script src="/assets/winter-hot-water.js" defer></script>
 <script src="/lead-send.js" defer></script>
+<script src="/assets/a11y.js?v=1" defer></script>
+<script src="/assets/bot.js?v=1" defer data-config="/assets/bot-config.json?v=1" data-core="/assets/bot-core.json?v=1"></script>
 </body>
 </html>

@@ -1,0 +1,317 @@
+{
+ "character": {
+  "name": "Walt",
+  "role": "Chicago bath planning helper",
+  "greeting": "Hi, I'm Walt. I help Chicago families plan a walk-in tub or accessible shower, from bungalow bathrooms to winter hot water. What can I help with?",
+  "bubble": "Hi, I'm Walt. Planning a bath change in Chicago?",
+  "colors": {
+   "skin": "#e2b48f",
+   "hair": "#9a9590",
+   "outfit": "#1f4e5f",
+   "accent": "#d8572a"
+  },
+  "hairStyle": "short",
+  "accessory": "cap",
+  "faceShape": "square"
+ },
+ "phone": "1-888-779-2284",
+ "quoteUrl": "/contact/",
+ "quickReplies": [
+  "How do quotes work?",
+  "My parent can't do stairs",
+  "Bungalow bathroom?",
+  "Help paying in Illinois",
+  "Talk to a person"
+ ],
+ "fallbackReplies": [
+  "How do quotes work?",
+  "Walk-in tub or shower?",
+  "Help paying in Illinois",
+  "Talk to a person"
+ ],
+ "siteKB": [
+  {
+   "id": "service-area",
+   "priority": 1,
+   "patterns": [
+    "do you install in chicago",
+    "do you serve the suburbs",
+    "do you install near me",
+    "chicago service area",
+    "do you come to naperville",
+    "which chicago neighborhoods"
+   ],
+   "answer": "Yes. We handle full installation across Chicago and the suburbs, from Evanston and Oak Park to Naperville, Joliet and Orland Park. See <a href=\"/chicago-neighborhoods/\">areas we serve</a>, or call {phone} with your ZIP code.",
+   "followups": [
+    "How do quotes work?",
+    "How long does install take?"
+   ]
+  },
+  {
+   "id": "stairs",
+   "patterns": [
+    "my parent cant do stairs",
+    "parent cant climb stairs",
+    "bedroom upstairs bathroom",
+    "one level living",
+    "first floor bathroom"
+   ],
+   "answer": "In many Chicago homes the simplest fix is making the main-floor bathroom usable with a walk-in tub or accessible shower in the old tub spot. Our <a href=\"/main-floor-bathroom-chicago/\">main-floor bathroom guide</a> compares the options.",
+   "followups": [
+    "Chicago permit?",
+    "Help paying in Illinois"
+   ]
+  },
+  {
+   "id": "bungalow",
+   "patterns": [
+    "bungalow bathroom",
+    "chicago bungalow",
+    "brick bungalow",
+    "small old bathroom",
+    "tiled alcove"
+   ],
+   "answer": "Many bungalows have a main-floor bath with a 60-inch tub alcove, a good fit for standard walk-in tubs and low-threshold shower pans. Expect older materials behind the tile, like mortar beds or cast-iron drains. See <a href=\"/measuring-chicago-bathrooms/\">measuring a Chicago bathroom</a>.",
+   "followups": [
+    "How do I measure?",
+    "My parent can't do stairs"
+   ]
+  },
+  {
+   "id": "two-flat",
+   "patterns": [
+    "two flat",
+    "2 flat",
+    "greystone",
+    "parent lives upstairs",
+    "first floor unit"
+   ],
+   "answer": "In a two-flat, moving a parent to the first-floor unit and updating that bathroom is often easier than fighting the stairs. Each unit is its own dwelling, so the work stays inside one unit. More in our <a href=\"/main-floor-bathroom-chicago/\">main-floor bathroom guide</a>.",
+   "followups": [
+    "Chicago permit?",
+    "How do quotes work?"
+   ]
+  },
+  {
+   "id": "walkup",
+   "patterns": [
+    "walk up apartment",
+    "third floor no elevator",
+    "courtyard building",
+    "walkup",
+    "no elevator"
+   ],
+   "answer": "A walk-in tub can be carried up most stairways, but the bather still has to climb them. Renters can ask for reasonable changes for a disability. See our <a href=\"/walk-in-tub-renters-condos-chicago/\">renters and condo guide</a>.",
+   "followups": [
+    "Renting?",
+    "My parent can't do stairs"
+   ]
+  },
+  {
+   "id": "basement",
+   "patterns": [
+    "basement bathroom",
+    "garden unit",
+    "basement shower",
+    "move parent to basement"
+   ],
+   "answer": "A basement reached only by steep stairs usually does not solve a stairs problem, and many Chicago basements have a history of water backing up in storms. A garden unit with an entry at ground level can work better.",
+   "followups": [
+    "My parent can't do stairs",
+    "Talk to a person"
+   ]
+  },
+  {
+   "id": "permit-chicago",
+   "patterns": [
+    "chicago permit",
+    "do i need a permit in chicago",
+    "express permit",
+    "who pulls the permit",
+    "building department chicago"
+   ],
+   "answer": "The City of Chicago lists replacing an existing plumbing fixture as eligible for its <a href=\"https://chicago.gov/city/en/depts/bldgs/provdrs/permits/svcs/express-permits.html\" target=\"_blank\" rel=\"noopener\">Express Permit Program</a>. Moving walls or doorways needs drawings and a standard permit. Suburbs have their own rules. See our <a href=\"/walk-in-tub-installation-chicago/\">installation guide</a>.",
+   "followups": [
+    "How long does install take?",
+    "How do quotes work?"
+   ]
+  },
+  {
+   "id": "winter-hot-water",
+   "patterns": [
+    "enough hot water in winter",
+    "water heater in january",
+    "tub runs cold",
+    "winter hot water",
+    "is my water heater big enough"
+   ],
+   "answer": "Winter city water comes in much colder, so more of the fill must come from the tank. Try the hot-water check on our <a href=\"/chicago-winter-bathroom-guide/#hot-water-check\">Chicago winter guide</a>, then send us a photo of your heater label.",
+   "followups": [
+    "Frozen pipes?",
+    "How do quotes work?"
+   ]
+  },
+  {
+   "id": "frozen-pipes",
+   "patterns": [
+    "frozen pipes",
+    "pipes froze",
+    "polar vortex",
+    "outside wall pipes",
+    "cold bathroom"
+   ],
+   "answer": "Pipes on outside walls are the ones that freeze. Our <a href=\"/chicago-winter-bathroom-guide/\">Chicago winter bathroom guide</a> covers prevention, staying warm in the tub and scheduling a winter install.",
+   "followups": [
+    "Winter hot water?",
+    "Talk to a person"
+   ]
+  },
+  {
+   "id": "winter-install",
+   "patterns": [
+    "install in winter",
+    "can you install in january",
+    "snow install",
+    "winter installation"
+   ],
+   "answer": "Yes, we install year round. In winter we protect the path in from snow and salt, and plan around water heater capacity. See <a href=\"/chicago-winter-bathroom-guide/\">scheduling a winter install</a>.",
+   "followups": [
+    "How long does install take?",
+    "How do quotes work?"
+   ]
+  },
+  {
+   "id": "ccp",
+   "patterns": [
+    "community care program",
+    "illinois department on aging",
+    "in home help illinois",
+    "help with bathing at home",
+    "senior helpline"
+   ],
+   "answer": "The Illinois <a href=\"https://ilaging.illinois.gov/programs/ccp.html\" target=\"_blank\" rel=\"noopener\">Community Care Program</a> serves residents 60 and older with assets of $17,500 or less and an assessed need, with in-home help that can include bathing. The Senior HelpLine is 1-800-252-8966.",
+   "followups": [
+    "Help paying in Illinois",
+    "Chicago senior services?"
+   ]
+  },
+  {
+   "id": "chicago-senior",
+   "patterns": [
+    "chicago senior services",
+    "dfss",
+    "family and support services",
+    "aging agency chicago",
+    "senior resources chicago"
+   ],
+   "answer": "The Chicago Department of Family and Support Services is the city's aging agency. Our <a href=\"/chicago-senior-resources/\">Chicago senior resources page</a> lists contacts, including the city's HomeMod program.",
+   "followups": [
+    "Home repair help?",
+    "Help paying in Illinois"
+   ]
+  },
+  {
+   "id": "home-repair-chicago",
+   "patterns": [
+    "sarfs",
+    "home repair program chicago",
+    "free grab bars chicago",
+    "senior home repair chicago",
+    "small accessible repairs"
+   ],
+   "answer": "Chicago's SARFS program covers small items like grab bars for income-eligible residents 60 and older, but its waiting list has been closed since December 21, 2022. The Home Repair Program opens in short windows. Details on our <a href=\"/main-floor-bathroom-chicago/\">main-floor bathroom guide</a>.",
+   "followups": [
+    "Help paying in Illinois",
+    "Chicago senior services?"
+   ]
+  },
+  {
+   "id": "paying-site",
+   "patterns": [
+    "help paying in illinois",
+    "help paying",
+    "illinois medicaid waiver",
+    "grants illinois",
+    "ways to pay for it"
+   ],
+   "answer": "Our <a href=\"/paying-for-a-walk-in-tub-illinois/\">Illinois funding guide</a> covers Medicare Advantage, Medicaid waivers, VA HISA and tax rules. Most programs need approval before work begins.",
+   "followups": [
+    "Does Medicare help?",
+    "VA help for veterans?"
+   ]
+  },
+  {
+   "id": "cost-chicago",
+   "patterns": [
+    "how much in chicago",
+    "chicago walk in tub cost",
+    "cost in chicago",
+    "what does it cost chicago"
+   ],
+   "answer": "Installed pricing depends on the bathroom and the model, so every home gets a free written quote. Our <a href=\"/walk-in-tub-cost-chicago/\">Chicago cost guide</a> explains national ranges and what moves a Chicago quote.",
+   "followups": [
+    "How do quotes work?",
+    "Help paying in Illinois"
+   ]
+  },
+  {
+   "id": "rental-condo",
+   "priority": 1,
+   "patterns": [
+    "renting in chicago",
+    "landlord approval",
+    "condo board",
+    "my landlord",
+    "condo association"
+   ],
+   "answer": "Fair housing law lets tenants with a disability make reasonable changes, and Illinois condo law asks boards to reasonably accommodate. Our <a href=\"/walk-in-tub-renters-condos-chicago/\">renters and condo guide</a> explains who pays and how to ask.",
+   "followups": [
+    "How do quotes work?",
+    "Talk to a person"
+   ]
+  },
+  {
+   "id": "ellas",
+   "patterns": [
+    "ellas bubbles",
+    "made in chicago",
+    "ella tub",
+    "chicago made tub"
+   ],
+   "answer": "Ella's Bubbles is one of the brands we carry, and Aging Safely Baths has been an authorized Ella's Bubbles dealer since 2012. See <a href=\"/walk-in-tub-features-chicago/\">walk-in tub features explained</a>.",
+   "followups": [
+    "What brands do you carry?",
+    "Warranty?"
+   ]
+  },
+  {
+   "id": "caregiver-chicago",
+   "patterns": [
+    "helping my mom in chicago",
+    "caregiver guide",
+    "bathing a parent",
+    "dad lives in chicago",
+    "parent in chicago"
+   ],
+   "answer": "Start with what feels hard for them today, then small steps like grab bars and a shower chair, and ask their doctor about an occupational therapist visit. Our <a href=\"/caregiver-bathing-guide/\">caregiver bathing guide</a> walks through it.",
+   "followups": [
+    "My parent can't do stairs",
+    "Walk-in tub or shower?"
+   ]
+  },
+  {
+   "id": "help-finder",
+   "patterns": [
+    "accessibility help finder",
+    "find help chicago",
+    "which program fits me",
+    "help finder"
+   ],
+   "answer": "Our <a href=\"/chicago-bathroom-accessibility-help/\">Chicago bathroom accessibility help finder</a> points you to programs that may fit your situation.",
+   "followups": [
+    "Help paying in Illinois",
+    "Talk to a person"
+   ]
+  }
+ ]
+}

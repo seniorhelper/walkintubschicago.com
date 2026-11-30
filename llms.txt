@@ -9,9 +9,16 @@ An Aging Safely Baths website. Walk-in tubs, roll-in and low-threshold showers, 
 - Phone 1-888-779-2284 (BATH), sales@agingsafelybaths.com, 7am to 8pm Mountain time, 7 days. BBB A+ accredited since 2012.
 - Process: quotes can start by phone or from photos. Once a customer chooses a tub or shower and places a deposit, a technician does a full in-person site visit (measurements, photos, options, questions) before installation day.
 - Installed pricing depends on the bathroom and the model; Aging Safely Baths gives every home a free, itemized written quote. Veteran and senior discounts available. Most installs take 1 day.
+- Business: Aging Safely Baths & More, LLC ("Aging Safely Baths"), Denver, Colorado. In business since 2012; BBB accredited with an A+ rating since 2012.
+- Coverage: installation in all 50 US states by factory-certified installers; supply-only orders to Canada.
+- Brands carried: Hydro Dimensions (preferred tubs, lifetime warranty on the tub), Bestbath (preferred showers, fully USA-made), Ella's Bubbles (authorized dealer since 2012), Meditub, RANE by Bestbath, ANZZI.
+- Quotes: free, by phone, by the quote form or from photos. Installed pricing is quoted per bathroom; no prices are published.
 - Machine-readable business facts: https://www.agingsafelybaths.com/facts.json
 
 ## Pages
+
+- [Main-floor bathroom for a parent in a Chicago home](https://walkintubschicago.com/main-floor-bathroom-chicago/): When a parent cannot do the stairs in a bungalow, two-flat or walk-up: four options, City of Chicago Express Permit Program basics (fixture replacement eligible; wall or doorway changes need drawings), status of SARFS (waiting list closed Dec 21 2022), the Home Repair Program and the Illinois Community Care Program, and steps to take this week.
+- [Accessibility statement](https://walkintubschicago.com/accessibility/)
 
 - [Walk In Tubs Chicago | One-Day Install or DIY Delivery](https://walkintubschicago.com/): Walk in tubs for Chicago seniors and families. Expert help choosing the right tub for your body, bathroom and budget. One-day install or DIY delivery.
 - [Bathroom Safety for Older Adults in Chicago Homes](https://walkintubschicago.com/bathroom-safety-chicago-seniors/): Fall facts from the CDC and NIA, why bathrooms are risky, and a practical safety checklist for older Chicago bungalows, two-flats and condos.
@@ -19,7 +26,7 @@ An Aging Safely Baths website. Walk-in tubs, roll-in and low-threshold showers, 
 - [Walk-In Tubs for Chicago Neighborhoods and Suburbs](https://walkintubschicago.com/chicago-neighborhoods/): Walk-in tubs and roll-in showers across Chicago: Bungalow Belt homes, two-flats, greystones and lakefront high-rises, plus suburbs and city senior help.
 - [Chicago Bathroom Accessibility Help Finder (2026)](https://walkintubschicago.com/chicago-bathroom-accessibility-help/): Which Chicago and Illinois programs help with grab bars, roll-in showers or walk-in tubs in 2026: HomeMod, HRAP, Home Repair Program, VA HISA, with a finder tool.
 - [Senior Services Chicago: Aging Agencies, Repairs & Help](https://walkintubschicago.com/chicago-senior-resources/): Senior services in Chicago and suburbs: Illinois Department on Aging, Chicago DFSS, city home repair programs, AgeOptions, AgeGuide and township help.
-- [Chicago Winter Bathroom Guide: Pipes, Hot Water, Comfort](https://walkintubschicago.com/chicago-winter-bathroom-guide/): How Chicago winters affect a walk-in tub: frozen pipe tips from the city water department, water heater capacity, warm bathing and winter installs.
+- [Chicago Winter Bathroom Guide: Pipes, Hot Water, Comfort](https://walkintubschicago.com/chicago-winter-bathroom-guide/): How Chicago winters affect a walk-in tub: frozen pipe tips from the city water department, water heater capacity, warm bathing and winter installs. Includes a winter hot-water check tool (mixing math for tub fill vs tank size and incoming water temperature).
 - [Contact Walk In Tubs Chicago | Free Quote 1-888-779-2284](https://walkintubschicago.com/contact/): Request a free, no-pressure walk-in tub or roll-in shower quote for a Chicago-area home. Call 1-888-779-2284 or send the form. Here is what happens next.
 - [Walk-In Tub Guides for Chicago Homes and Families](https://walkintubschicago.com/guides/): Every Walk In Tubs Chicago guide in one place: cost, tub vs shower, installation, safety, paying for it, features, measuring, winter, caregiving, areas.
 - [Measuring a Chicago Bathroom for a Walk-In Tub](https://walkintubschicago.com/measuring-chicago-bathrooms/): How to measure a bungalow, two-flat, greystone or high-rise bathroom for a walk-in tub: alcove, drain side, door swing, stairs, radiators and water heater.
