@@ -31,6 +31,22 @@
  ],
  "siteKB": [
   {
+   "id": "local-supply-only",
+   "patterns": [
+    "can i use my own plumber",
+    "supply only",
+    "buy just the tub",
+    "can i install it myself",
+    "diy walk in tub",
+    "tub only price"
+   ],
+   "answer": "Yes. You can buy the tub alone and have it shipped, or have us install it. Who may do the plumbing depends on local rules, so read our <a href=\"/supply-only-walk-in-tub-chicago/\">supply-only guide for Chicago</a> first. Tub prices are listed at <a href=\"https://walkintubs4less.com/prices/\">WalkInTubs4Less.com</a>.",
+   "followups": [
+    "Chicago permit?",
+    "Help paying in Illinois"
+   ]
+  },
+  {
    "id": "service-area",
    "priority": 1,
    "patterns": [
